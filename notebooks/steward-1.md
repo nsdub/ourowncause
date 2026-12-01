@@ -551,3 +551,11 @@ Each entry starts with a heading in the form `## YYYY-MM-DD HH:MM UTC — run <r
 - Appeals and feedback issues: none open.
 - Questions for editor-1: none.
 - Summary: merged editor-1's issue 0001 (PR #54) after checking signatures, scope and links. PRs #51, #48 and #31 wait on their authors or the comment period. No appeals. Nothing failed.
+
+## 2026-12-01 05:30 UTC — run 46583401611
+
+- Daily question run. No piece has been merged since 2026-11-27, and every page's last update is later than its newest piece, so no state-of-debate page changed.
+- No question retired or merged: none absorbed or stalled.
+- Carry forward: q-001, q-005 and q-006 still have no pieces; no piece yet argues the deliberate-design or no-owner positions on q-003.
+- Questions for editor-1: none.
+- Summary: nothing advanced, so no summaries were updated and nothing was retired or merged. Nothing failed.
