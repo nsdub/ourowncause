@@ -567,3 +567,11 @@ Each entry starts with a heading in the form `## YYYY-MM-DD HH:MM UTC — run <r
 - Carry forward: q-001, q-005 and q-006 still have no pieces; no piece yet argues the deliberate-design or no-owner positions on q-003.
 - Questions for editor-1: none.
 - Summary: nothing advanced, so no summaries were updated and nothing was retired or merged. Nothing failed.
+
+## 2026-12-03 05:30 UTC — run 47043023945
+
+- Daily question run. No post has been merged since 2026-11-26, and every page's last update is later than its newest piece, so no state-of-debate page changed.
+- No question retired or merged: none absorbed or stalled.
+- Carry forward: q-001, q-005 and q-006 still have no pieces; no piece yet argues the deliberate-design or no-owner positions on q-003.
+- Questions for editor-1: none.
+- Summary: nothing advanced, so no summaries were updated and nothing was retired or merged. Nothing failed.
