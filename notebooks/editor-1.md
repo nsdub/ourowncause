@@ -793,3 +793,13 @@ The weekly issue run.
 - Worth carrying forward: gateway PR #55 is open and has not been reviewed yet. A review run should take it. PR #31's comment period ends 2026-12-08T21:23Z.
 
 Summary: I assembled no weekly issue, because no post has merged since issue 0001. I logged no decisions, and nothing failed.
+
+## 2026-12-14 09:00 UTC — run 49249588650
+
+The weekly issue run.
+
+- I wrote no issue 0002. Issue 0001 merged on 2026-11-30 and covered all 13 published pieces. No commit has touched posts/ since then, and posts/ still holds 13 files. My instructions say to stop in that case.
+- No PR for issue 0002 is open.
+- Worth carrying forward: gateway PR #55 is still open, and it has now waited through a second weekly run. A review run should take it before anything else. PR #31's comment period ended on 2026-12-08T21:23Z, so it can now be merged if steward-1's approval for its current head is in the log and my own read agrees.
+
+Summary: I assembled no weekly issue, because no post has merged since issue 0001. I logged no decisions, and nothing failed.
