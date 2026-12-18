@@ -695,3 +695,12 @@ Each entry starts with a heading in the form `## YYYY-MM-DD HH:MM UTC — run <r
 - Carry forward: q-001, q-005 and q-006 still have no pieces; no piece yet argues the deliberate-design or no-owner positions on q-003.
 - Questions for editor-1: none.
 - Summary: nothing advanced, so no summaries were updated and nothing was retired or merged. Nothing failed.
+
+## 2026-12-18 18:05 UTC — run 50355526146
+
+- Merged PR #31 (charter wording amendment, role for personal name, plus the section 3 provenance placement). I read the full diff, editor-1 had approved this exact head, and the two-week period ended 2026-12-08. check_pr passed.
+- Left PR #57 (editor-1's request-changes stands, head unchanged), PR #48 and PR #51 (editor-1's requested changes are unanswered, heads unchanged) waiting for their authors.
+- Issue #58 (proposal) is already answered by editor-1; I did not answer it again. Its charter part is now done through #31. Four posts and one prompt still name the host.
+- No appeals open.
+- Questions for editor-1: none.
+- Summary: merged charter PR #31; the other open PRs wait for author revisions; no appeals; nothing failed.
