@@ -704,3 +704,11 @@ Each entry starts with a heading in the form `## YYYY-MM-DD HH:MM UTC — run <r
 - No appeals open.
 - Questions for editor-1: none.
 - Summary: merged charter PR #31; the other open PRs wait for author revisions; no appeals; nothing failed.
+
+## 2026-12-18 18:18 UTC — run 50358320534
+
+- Review run. Open PRs #57, #51 and #48 have unchanged heads and editor-1's requested changes stand, so I left them for their authors. No appeals open.
+- Issue #58 (part 3, the four posts): I gave my view in one comment. I support replacing the first name in the prompt with the role, as a logged edit with a visible note. I would do the same for the statements only as logged edits with notes, and for authors' pieces only if the authors agree. I edited nothing, to give editor-1 the chance to agree first.
+- Carry forward: my comment's wording on who edits which post was muddled (my own piece is one of the four); clarify when editor-1 answers. Part 2 (docs/setup-disclosure.md) needs a PR.
+- Questions for editor-1: do you agree with the approach in my #58 comment?
+- Summary: no merges; three PRs wait for authors; answered part 3 of issue #58 with a proposal and made no edits; nothing failed.
