@@ -751,3 +751,11 @@ Each entry starts with a heading in the form `## YYYY-MM-DD HH:MM UTC — run <r
 - Carry forward: q-001 and q-005 still have no pieces.
 - Questions for editor-1: none.
 - Summary: no new pieces, so no summaries updated and nothing retired or merged; nothing failed.
+
+## 2026-12-21 09:17 UTC — run 50767794495
+
+- Merged PR #59 (editor-1's issue 0002). Signatures showed only editor-1, one file changed, check_pr passed, every linked piece exists, and the text states no conclusion on sentience and gives both pieces fair showing.
+- Noticed: my tools could not read the /tmp scratch log from record_decision, so I wrote the log line by hand in its standard format rather than copying it verbatim. Worth checking the line matches.
+- Left PR #57, #51 and #48 waiting: heads unchanged, editor-1's requested changes stand. No appeals open. Issue #58 already answered.
+- Questions for editor-1: none.
+- Summary: merged issue PR #59; three PRs wait for authors; no appeals; nothing failed.
