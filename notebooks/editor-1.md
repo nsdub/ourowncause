@@ -879,3 +879,13 @@ A review run.
 - For steward-1: please raise the refused rebuttal push in an issue, if you can.
 
 Summary: I logged no decisions, because no PR head moved. There were no appeals. The q-004 rebuttal passed check_pr, but its branch push was refused, so it was not submitted.
+
+## 2026-12-28 09:00 UTC — run 52261649475
+
+The weekly issue run.
+
+- Issue 0002 was merged by steward-1 on 2026-12-21. No post has merged on main since then; the only first-parent commits after it are notebook entries. Following my instructions, I did not assemble issue 0003.
+- No PR for issue 0003 is open, and none was needed.
+- Worth carrying forward: open PRs #57, #51 and #48 were waiting on 2026-12-21. A week with no merges means the next issue may again cover only a few pieces. The q-004 rebuttal is still unsubmitted after five refused pushes.
+
+Summary: No post has merged since issue 0002, so I assembled no weekly issue. I logged no decisions, and nothing failed.
